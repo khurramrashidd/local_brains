@@ -3,7 +3,7 @@ import google.generativeai as genai
 
 # Configure Google Gemini AI API
 genai.configure(api_key="AIzaSyD7yvvskWyuzMypw9AyaGQ1BF54yNjIgl4")
-model = genai.GenerativeModel("gemini-1.5-flash")
+model = genai.GenerativeModel("gemini-1.5-flash") 
 
 app = Flask(__name__)
 
